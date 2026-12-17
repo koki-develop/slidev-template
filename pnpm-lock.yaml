@@ -13,7 +13,7 @@ importers:
         version: 1.2.4
       '@slidev/cli':
         specifier: 51.8.2
-        version: 51.8.2(@babel/parser@7.29.17)(@nuxt/kit@3.21.11)(@oxc-project/types@0.153.0)(@types/markdown-it@14.2.0)(@types/node@22.20.7)(@vue/compiler-sfc@3.5.47)(cac@7.1.1)(markdown-it-async@2.2.0)(playwright-chromium@1.50.1)(postcss@8.5.34)(rollup@4.70.0)(sass@1.108.2)(srvx@1.0.8)(tsx@4.23.15)
+        version: 51.8.2(@babel/parser@7.29.17)(@nuxt/kit@3.21.11)(@oxc-project/types@0.153.0)(@types/markdown-it@14.2.0)(@types/node@22.20.7)(@vue/compiler-sfc@3.5.47)(cac@7.1.1)(markdown-it-async@2.2.0)(playwright-chromium@1.66.0)(postcss@8.5.34)(rollup@4.70.0)(sass@1.108.2)(srvx@1.0.8)(tsx@4.23.15)
       slidev-theme-penguin:
         specifier: 2.3.1
         version: 2.3.1(@nuxt/kit@3.21.11)(@vue/compiler-sfc@3.5.47)(postcss@8.5.34)(rollup@4.70.0)(typescript@5.9.3)(vite@6.4.6(@types/node@22.20.7)(jiti@2.7.0)(sass@1.108.2)(tsx@4.23.15)(yaml@2.9.1))(vue@3.5.46(typescript@5.9.3))
@@ -22,8 +22,8 @@ importers:
         version: 3.5.46(typescript@5.9.3)
     devDependencies:
       playwright-chromium:
-        specifier: 1.50.1
-        version: 1.50.1
+        specifier: 1.66.0
+        version: 1.66.0
       prettier:
         specifier: 3.8.1
         version: 3.8.1
@@ -3014,14 +3014,14 @@ packages:
   plantuml-encoder@1.4.0:
     resolution: {integrity: sha512-sxMwpDw/ySY1WB2CE3+IdMuEcWibJ72DDOsXLkSmEaSzwEUaYBT6DWgOfBiHGCux4q433X6+OEFWjlVqp7gL6g==}
 
-  playwright-chromium@1.50.1:
-    resolution: {integrity: sha512-0IKyCdwS5dDoGE3EqqfYtX24qF6+ef1UI6OLn2VUi2aHOgsI/KnESRm6/Ws0W78SrwhLi6lLlAL6fQISoO1cfw==}
-    engines: {node: '>=18'}
+  playwright-chromium@1.66.0:
+    resolution: {integrity: sha512-Qxgso6rgotX0XOCeSnF51vuL3dxh/MPO3el8fGoTP5YD4u7sQ4ollH22PbupPalWHccEGATvxbZpaqIYgk1TMw==}
+    engines: {node: '>=20'}
     hasBin: true
 
-  playwright-core@1.50.1:
-    resolution: {integrity: sha512-ra9fsNWayuYumt+NiM069M6OkcRb1FZSK8bgi66AtpFoWkg2+y0bJSNmkFrWhMbEBbVKC/EruAHH3g0zmtwGmQ==}
-    engines: {node: '>=18'}
+  playwright-core@1.66.0:
+    resolution: {integrity: sha512-VjAtmvoI0E5oNYeas7l4sVNybr2Q0fW67YLQGdXQgYvG4YV2DivtSDRaKnVuJuRYhqE6lBs/Mbq7B0FELupSjA==}
+    engines: {node: '>=20'}
     hasBin: true
 
   points-on-curve@0.2.0:
@@ -4651,7 +4651,7 @@ snapshots:
 
   '@sindresorhus/is@5.6.0': {}
 
-  '@slidev/cli@51.8.2(@babel/parser@7.29.17)(@nuxt/kit@3.21.11)(@oxc-project/types@0.153.0)(@types/markdown-it@14.2.0)(@types/node@22.20.7)(@vue/compiler-sfc@3.5.47)(cac@7.1.1)(markdown-it-async@2.2.0)(playwright-chromium@1.50.1)(postcss@8.5.34)(rollup@4.70.0)(sass@1.108.2)(srvx@1.0.8)(tsx@4.23.15)':
+  '@slidev/cli@51.8.2(@babel/parser@7.29.17)(@nuxt/kit@3.21.11)(@oxc-project/types@0.153.0)(@types/markdown-it@14.2.0)(@types/node@22.20.7)(@vue/compiler-sfc@3.5.47)(cac@7.1.1)(markdown-it-async@2.2.0)(playwright-chromium@1.66.0)(postcss@8.5.34)(rollup@4.70.0)(sass@1.108.2)(srvx@1.0.8)(tsx@4.23.15)':
     dependencies:
       '@antfu/ni': 24.4.0
       '@antfu/utils': 9.3.0
@@ -4724,7 +4724,7 @@ snapshots:
       yaml: 2.9.1
       yargs: 17.7.3
     optionalDependencies:
-      playwright-chromium: 1.50.1
+      playwright-chromium: 1.66.0
     transitivePeerDependencies:
       - '@babel/parser'
       - '@devframes/agentic'
@@ -7229,11 +7229,11 @@ snapshots:
 
   plantuml-encoder@1.4.0: {}
 
-  playwright-chromium@1.50.1:
+  playwright-chromium@1.66.0:
     dependencies:
-      playwright-core: 1.50.1
+      playwright-core: 1.66.0
 
-  playwright-core@1.50.1: {}
+  playwright-core@1.66.0: {}
 
   points-on-curve@0.2.0: {}
 
